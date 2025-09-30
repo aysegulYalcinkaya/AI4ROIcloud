@@ -28,6 +28,8 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15
 					display: inline-block;
 				}</style>
 <link rel="stylesheet" id="wp-block-navigation-css" href="/wp-includes/blocks/navigation/style.min.css?ver=6.8" media="all">
+<link rel="stylesheet" id="chatbot-css" href="/wp-includes/css/chatbot.css?ver=6.8.1" media="all">
+
 <style id="block-visibility-screen-size-styles-inline-css">/* Large screens (desktops, 992px and up) */
 @media ( min-width: 992px ) {
 	.block-visibility-hide-large-screen {
@@ -205,9 +207,10 @@ font-weight:700
 							<button aria-label="Close menu" class="wp-block-navigation__responsive-container-close" data-wp-on-async--click="actions.closeMenuOnClick"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z"></path></svg></button>
 							<div class="wp-block-navigation__responsive-container-content" data-wp-watch="callbacks.focusFirstElement" id="modal-1-content">
 								<ul class="wp-block-navigation__container is-responsive items-justified-left wp-block-navigation">
-<li class=" wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="https://ai4good2.org/"><span class="wp-block-navigation-item__label">AI4Good2</span></a></li>
-<li class=" wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="https://s3.us-east-1.amazonaws.com/www.ai4roi.cloud/AI4ROI_cloud_splash.html"><span class="wp-block-navigation-item__label">Login</span></a></li>
-</ul>
+									<input type="button" class="wp-block-button__link wp-element-button" style="width:120px;background-color: #cf2e2e;" value="Learn More" onclick="window.AI4G_CHAT.open();"/>	
+									<li class=" wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="https://ai4good2.org/"><span class="wp-block-navigation-item__label">AI4Good2</span></a></li>
+									<li class=" wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="https://s3.us-east-1.amazonaws.com/www.ai4roi.cloud/AI4ROI_cloud_splash.html"><span class="wp-block-navigation-item__label">Login</span></a></li>
+								</ul>
 							</div>
 						</div>
 					</div>
@@ -248,9 +251,10 @@ font-weight:700
 							<button aria-label="Close menu" class="wp-block-navigation__responsive-container-close" data-wp-on-async--click="actions.closeMenuOnClick"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z"></path></svg></button>
 							<div class="wp-block-navigation__responsive-container-content" data-wp-watch="callbacks.focusFirstElement" id="modal-2-content">
 								<ul class="wp-block-navigation__container is-responsive items-justified-left wp-block-navigation">
-<li class=" wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="https://ai4good2.org/"><span class="wp-block-navigation-item__label">AI4Good2</span></a></li>
-<li class=" wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="https://s3.us-east-1.amazonaws.com/www.ai4roi.cloud/AI4ROI_cloud_splash.html"><span class="wp-block-navigation-item__label">Login</span></a></li>
-</ul>
+									<input type="button" class="wp-block-button__link wp-element-button" style="width:120px;background-color: #cf2e2e;" value="Learn More" onclick="window.AI4G_CHAT.open();"/>
+									<li class=" wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="https://ai4good2.org/"><span class="wp-block-navigation-item__label">AI4Good2</span></a></li>
+									<li class=" wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="https://s3.us-east-1.amazonaws.com/www.ai4roi.cloud/AI4ROI_cloud_splash.html"><span class="wp-block-navigation-item__label">Login</span></a></li>
+								</ul>
 							</div>
 						</div>
 					</div>
@@ -438,7 +442,7 @@ font-weight:700
 
 
 <div class="wp-block-group alignwide is-layout-flow wp-block-group-is-layout-flow" style="padding-top:var(--wp--preset--spacing--20);padding-bottom:0">
-<p class="has-text-align-center has-contrast-2-color has-text-color has-link-color has-small-font-size wp-elements-e3c2d9ab6c550bdabaee3a6c12a17be1">©2025 AI4ROI Cloud Inc. All Rights Reserved</p>
+<p class="has-text-align-center has-contrast-2-color has-text-color has-link-color has-small-font-size wp-elements-e3c2d9ab6c550bdabaee3a6c12a17be1">©2025 AI4ROI Inc. nonprofit 501C3 EIN 39-2856343</p>
 </div>
 </div>
 </footer>
@@ -483,5 +487,14 @@ font-weight:700
 		// Inject the skip link.
 		sibling.parentElement.insertBefore( skipLink, sibling );
 	}() );</script>
+	<!-- ⬆️ ***************************************start of chatbot**************************************** -->
+
+<div id="ai4g-chat-launcher" title="Open chat">💬</div>
+<div id="ai4g-chat" aria-live="polite">
+  <div class="ai4g-header"><div class="dot"></div> AI4Good²</div>
+  <div class="ai4g-body" id="ai4g-body"></div>
+  <button class="ai4g-close" id="ai4g-close" aria-label="Close">×</button>
+</div>
+<script src="/wp-includes/js/chatbot.js"></script>
 </body>
 </html>
